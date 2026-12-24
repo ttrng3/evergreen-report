@@ -66,6 +66,8 @@ ul.b li{ font-size:28px; line-height:1.4; color:var(--body); margin-bottom:14px;
 .ob.sv{ background:#ECEBE4; color:var(--ink); border:1px solid var(--line); }
 .ob.pt{ background:#FFFFFF; color:var(--body); border:1px dashed var(--mute); font-weight:400; font-family:'Inter', Arial, sans-serif; }
 section.dark .dec .n{ color:#8FC7A9; } section.dark .dec{ border-bottom-color:#2B3A57; } section.dark .dec p{ color:#C9D1DE; }
+#target-org .ob{ font-size:24px; padding:12px 16px; }
+#target-org .org-row .lane{ font-size:24px; }
 
 html,body{margin:0;background:#2B2F36;}
 .wrap{max-width:1400px;margin:0 auto;padding:24px 16px 64px;}
@@ -74,8 +76,8 @@ html,body{margin:0;background:#2B2F36;}
 .scale>section{width:1920px;height:1080px;position:relative;overflow:hidden;}
 .hdr{color:#C9D1DE;font-family:Inter,Arial,sans-serif;font-size:14px;margin:0 0 16px;}
 @media print{html,body{background:#fff} .frame{box-shadow:none;break-inside:avoid;} .hdr{display:none}}
-</style></head><body><div class="wrap"><p class="hdr">Evergreen: hiện trạng và các quyết định cần đưa ra · bản 24/12/2026 · tài liệu nội bộ, vui lòng không chuyển tiếp</p>
-<div class="frame"><div class="scale"><section id="cover" class="dark">
+</style></head><body><div class="wrap"><p class="hdr">Evergreen: hiện trạng và các quyết định cần đưa ra · bản 24/12/2026, cập nhật cơ cấu · tài liệu nội bộ, vui lòng không chuyển tiếp</p>
+<div class="frame" id="s-cover"><div class="scale"><section id="cover" class="dark">
 <div class="cover-band"></div>
 <p class="eyebrow">Công ty CP Evergreen Đầu tư · Ban Tái cấu trúc</p>
 <h1 style="width:1500px">Evergreen hôm nay:<br>hiện trạng và các quyết định cần đưa ra</h1>
@@ -83,7 +85,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Bản cập nhật 24/12/2026 · Lưu hành nội bộ: HĐQT và chủ sở hữu</span><span>Số liệu quản trị chưa đối chiếu sổ</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="summary">
+</div></div><div class="frame" id="s-summary"><div class="scale"><section id="summary">
 <p class="eyebrow">Kết luận một trang</p>
 <h2 style="width:1600px">Evergreen là doanh nghiệp golf có nhà hàng đi kèm. Ba mảng lãi đang gánh bốn mảng lỗ và một văn phòng quá nặng.</h2>
 <div class="cards" style="margin-top:8px">
@@ -97,7 +99,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Số liệu 9T 2026 từ bản in P&amp;L quản trị: chưa đối chiếu với sổ kế toán</span><span>2</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="numbers">
+</div></div><div class="frame" id="s-numbers"><div class="scale"><section id="numbers">
 <p class="eyebrow">Kết quả 9 tháng 2026 theo đơn vị</p>
 <h2>Lãi tập trung ở ba đơn vị; Bonchon lỗ nhiều nhất</h2>
 <div style="display:flex;flex-direction:column;gap:10px;width:1664px">
@@ -116,7 +118,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: P&amp;L quản trị 9T 2026, bản in. Độ tin cậy: chưa đối chiếu</span><span>3</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="audit" class="alt">
+</div></div><div class="frame" id="s-audit"><div class="scale"><section id="audit" class="alt">
 <p class="eyebrow">Lịch sử lỗ và độ tin cậy của số</p>
 <h2 style="width:1600px">Hai năm kiểm toán đều lỗ và đều bị ý kiến ngoại trừ. Ba bộ số chưa khớp nhau.</h2>
 <div class="cols">
@@ -136,7 +138,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Số liệu kiểm toán: BCTC 2024, 2025. Số 2026: quản trị</span><span>4</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="kpmg-maturity">
+</div></div><div class="frame" id="s-kpmg-maturity"><div class="scale"><section id="kpmg-maturity">
 <p class="eyebrow">KPMG, rà soát hiện trạng, 12/2025</p>
 <h2>KPMG chấm Evergreen 1,8 trên 5 về mức độ trưởng thành</h2>
 <div class="cols" style="align-items:flex-start">
@@ -156,7 +158,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: KPMG, “Rà soát hiện trạng và xác định cơ hội cải thiện”, tr. 12. Tài liệu bảo mật</span><span>5</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="kpmg-voice" class="alt">
+</div></div><div class="frame" id="s-kpmg-voice"><div class="scale"><section id="kpmg-voice" class="alt">
 <p class="eyebrow">KPMG, tiếng nói từ đội ngũ, 12/2025</p>
 <h2>Nhân viên đã nói ra vấn đề từ một năm trước</h2>
 <div class="cols" style="align-items:flex-start">
@@ -173,7 +175,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: KPMG, tr. 4; phỏng vấn các bộ phận 16–23/12/2026</span><span>6</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="kpmg-progress">
+</div></div><div class="frame" id="s-kpmg-progress"><div class="scale"><section id="kpmg-progress">
 <p class="eyebrow">KPMG đề xuất 01/2026, đến 12/2026</p>
 <h2>Gần một năm sau, phần lớn đề xuất chưa làm</h2>
 <table class="t" style="width:1664px">
@@ -188,7 +190,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: KPMG “Đề xuất cải tiến” 01/2026; sơ đồ tổ chức 01/07/2026; hồ sơ Ban Tái cấu trúc. Hiện trạng: cần hoàn thiện</span><span>7</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="kpmg-gap" class="dark">
+</div></div><div class="frame" id="s-kpmg-gap"><div class="scale"><section id="kpmg-gap" class="dark">
 <p class="eyebrow">Rà soát dữ liệu kế toán</p>
 <h2 style="width:1600px">KPMG để trống phần rà soát dữ liệu kế toán. Từ 15/12, nội bộ đã tự làm phần này.</h2>
 <div class="cols" style="align-items:flex-start">
@@ -206,7 +208,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: KPMG “Đề xuất cải tiến” 01/2026, tr. 17; chỉ đạo của Trưởng Ban từ 15/12/2026</span><span>8</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="heard">
+</div></div><div class="frame" id="s-heard"><div class="scale"><section id="heard">
 <p class="eyebrow">Làm việc với các bộ phận, 16–23/12/2026</p>
 <h2>Năm điều nghe thấy ở mọi bộ phận</h2>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px 40px;width:1664px">
@@ -219,7 +221,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: phỏng vấn GĐĐH, GĐ Tài chính, GĐ Nhân sự, Kế toán trưởng, Phó phòng Kế toán. Lời người được hỏi: chưa xác nhận</span><span>9</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="bonchon" class="alt">
+</div></div><div class="frame" id="s-bonchon"><div class="scale"><section id="bonchon" class="alt">
 <p class="eyebrow">Bonchon, 4 cửa hàng</p>
 <h2 style="width:1600px">Bonchon lỗ 1,56 tỷ trong 9 tháng, và tháng 12 lộ ra thất thoát tiền tại cửa hàng</h2>
 <div class="cards">
@@ -233,7 +235,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: biên bản 14/12, 3 bản tường trình 20/12, báo cáo ngày 15–20/12, P&amp;L 9T. Số thất thoát: cần hoàn thiện</span><span>10</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="caycau">
+</div></div><div class="frame" id="s-caycau"><div class="scale"><section id="caycau">
 <p class="eyebrow">Cây Cau</p>
 <h2 style="width:1600px">Cây Cau còn lãi, nhưng tháng 12 đi chậm và đối thủ mới đang kéo khách</h2>
 <div class="cards">
@@ -247,7 +249,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: phiếu doanh thu ngày 07–20/12, so sánh báo giá NCC 21/12. Doanh thu: chưa đối chiếu POS và ngân hàng</span><span>11</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="epga" class="alt">
+</div></div><div class="frame" id="s-epga"><div class="scale"><section id="epga" class="alt">
 <p class="eyebrow">EPGA, học viện golf</p>
 <h2 style="width:1600px">EPGA là nguồn tiền chính, nhưng đang tăng doanh thu bằng giảm giá</h2>
 <div class="cards">
@@ -261,7 +263,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: file EPGA kế hoạch 2027 và thực hiện 10T 2026 (16/12). Đã đối chiếu giữa hai file quản trị, chưa với sổ</span><span>12</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="legal">
+</div></div><div class="frame" id="s-legal"><div class="scale"><section id="legal">
 <p class="eyebrow">Rủi ro pháp lý, cần luật sư trước khi làm tiếp</p>
 <h2>Năm việc đang mở có thể thành khoản phạt hoặc tranh chấp</h2>
 <table class="t" style="width:1664px">
@@ -275,21 +277,21 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: hồ sơ Ban Tái cấu trúc 06–22/12/2026. Nhận định chưa có ý kiến luật sư</span><span>13</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="target-org">
-<p class="eyebrow">Cơ cấu đề xuất (trình HĐQT, chưa có hiệu lực)</p>
-<h2>Mười ghế quản lý, ba tuyến: kiểm soát, kinh doanh, dịch vụ dùng chung</h2>
-<div style="display:flex;flex-direction:column;gap:22px;width:1664px">
+</div></div><div class="frame" id="s-target-org"><div class="scale"><section id="target-org">
+<p class="eyebrow">Cơ cấu đề xuất, bản 24/12 (trình HĐQT, chưa có hiệu lực)</p>
+<h2>Mười ghế quản lý trong ba tuyến</h2>
+<div style="display:flex;flex-direction:column;gap:14px;width:1664px">
 <div class="org-row"><div class="ob top">Hội đồng Quản trị</div></div>
-<div class="org-row"><div class="ob ctl">1 · Kiểm soát nội bộ<br><span>báo cáo thẳng HĐQT, thuê ngoài theo đợt</span></div><div class="ob ctl">Thư ký công ty &amp; pháp lý<br><span>nghị quyết, hợp đồng, giấy phép</span></div><div class="ob ceo">2 · Giám đốc Điều hành<br><span>một P&amp;L toàn công ty</span></div></div>
-<div class="org-row"><p class="lane">Kinh doanh, tự chịu P&amp;L</p><div class="ob bu">3 · EPGA &amp; golf</div><div class="ob bu">4 · F&amp;B: Cây Cau, Tí Tách, Bonchon</div><div class="ob bu">5 · Sự kiện &amp; khách đoàn</div><div class="ob bu">Pickaboo (liên doanh)</div></div>
-<div class="org-row"><p class="lane">Dịch vụ dùng chung</p><div class="ob sv">6 · Tài chính</div><div class="ob sv">7 · Kế toán trưởng</div><div class="ob sv">8 · Mua hàng</div><div class="ob sv">9 · Nhân sự – Hành chính</div><div class="ob sv">10 · Marketing</div></div>
-<div class="org-row"><p class="lane">Hợp đồng đối tác</p><div class="ob pt">Vị Eatery · CityFarm · phần đối tác Pickaboo · dịch vụ cho Ecodemy: Tài chính đối soát hằng tháng</div></div>
+<div class="org-row"><div class="ob ctl">Trưởng Ban Tái cấu trúc, kiêm 1 · Kiểm soát nội bộ<br><span>việc Trưởng Ban tự quyết: kiểm toán thuê ngoài, báo thẳng HĐQT</span></div><div class="ob ctl" style="flex:0 0 420px">Thư ký công ty &amp; pháp lý<br><span>nghị quyết, hợp đồng, giấy phép</span></div><div class="ob ceo" style="flex:0 0 420px">2 · Giám đốc Điều hành<br><span>một P&amp;L toàn công ty</span></div></div>
+<div class="org-row"><p class="lane">Kinh doanh, tự chịu P&amp;L</p><div class="ob bu">3 · EPGA &amp; golf</div><div class="ob bu">4 · F&amp;B: Cây Cau, Tí Tách, Bonchon<br><span>quản lý vùng Bonchon</span></div><div class="ob bu">5 · Bán hàng doanh nghiệp, sự kiện &amp; khách đoàn</div><div class="ob bu">Pickaboo (liên doanh)</div></div>
+<div class="org-row"><p class="lane">Dịch vụ dùng chung</p><div class="ob sv">6 · Trưởng nhóm Tài chính<br><span>ngân sách, quỹ &amp; ngân hàng</span></div><div class="ob sv">7 · Kế toán trưởng<br><span>ghi sổ, không giữ quỹ</span></div><div class="ob sv">8 · Mua hàng<br><span>chỉ đặt hàng</span></div><div class="ob sv">9 · Nhân sự – Hành chính<br><span>gồm nhà ở nhân viên, IT</span></div><div class="ob sv">10 · Marketing<br><span>CRM, voucher</span></div></div>
+<div class="org-row"><p class="lane">Hợp đồng đối tác</p><div class="ob pt">Vị Eatery · CityFarm · phần đối tác Pickaboo · dịch vụ cho Ecodemy: GĐĐH đề xuất, Tài chính thẩm định, pháp lý rà soát</div></div>
 </div>
-<p class="note" style="margin-top:28px;width:1664px">Khác sơ đồ 01/07/2026: thêm Kiểm soát nội bộ; tách Kế toán trưởng khỏi Giám đốc Tài chính; Mua hàng rời khỏi Tài chính, báo cáo GĐĐH.</p>
-<div class="foot"><span>Nguồn: Phụ lục 12, cơ cấu mười ghế 17/12/2026, theo khung KPMG tr. 9</span><span>14</span></div>
+<p class="note" style="margin-top:16px;width:1664px">Đổi so với 17/12: quỹ tách khỏi kế toán; Tài chính là trưởng nhóm; nhà ở nhân viên về Nhân sự; ghế 5 giữ khách doanh nghiệp; Trưởng Ban kiêm Kiểm soát nội bộ.</p>
+<div class="foot"><span>Nguồn: Phụ lục 12 bản 4, 24/12/2026, theo khung KPMG tr. 9</span><span>14</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="roadmap" class="alt">
+</div></div><div class="frame" id="s-roadmap"><div class="scale"><section id="roadmap" class="alt">
 <p class="eyebrow">Lộ trình</p>
 <h2>Bốn giai đoạn, mỗi giai đoạn có điều kiện xong rõ ràng</h2>
 <div class="cards">
@@ -302,7 +304,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: lộ trình gửi cô 10/12/2026, cập nhật 24/12</span><span>15</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="decisions" class="dark">
+</div></div><div class="frame" id="s-decisions"><div class="scale"><section id="decisions" class="dark">
 <p class="eyebrow">Quyết định cần HĐQT và cô</p>
 <h2>Sáu quyết định để lộ trình chạy được</h2>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 56px;width:1664px">
@@ -316,7 +318,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Đề xuất của Trưởng Ban Tái cấu trúc. Ngoài Cây Cau, mọi việc là đề xuất trình HĐQT</span><span>16</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="missing">
+</div></div><div class="frame" id="s-missing"><div class="scale"><section id="missing">
 <p class="eyebrow">Thông tin còn thiếu</p>
 <h2>Gói 51 đầu việc gửi 11/12 mới về một việc</h2>
 <div class="cols" style="align-items:flex-start">
@@ -340,7 +342,7 @@ html,body{margin:0;background:#2B2F36;}
 <div class="foot"><span>Nguồn: danh sách việc theo bộ phận 11/12/2026, sổ theo dõi Ban Tái cấu trúc</span><span>17</span></div>
 
 </section>
-</div></div><div class="frame"><div class="scale"><section id="sources" class="alt">
+</div></div><div class="frame" id="s-sources"><div class="scale"><section id="sources" class="alt">
 <p class="eyebrow">Nguồn và độ tin cậy</p>
 <h2>Mỗi con số trong bản này đến từ đâu</h2>
 <table class="t" style="width:1664px">
